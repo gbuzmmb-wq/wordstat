@@ -1,0 +1,180 @@
+{
+  "cookies": [
+    {
+      "name": "yandexuid",
+      "value": "5538156861759068379",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "is_gdpr",
+      "value": "0",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "is_gdpr_b",
+      "value": "CJGlXxCJ2gIoAg==",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "yuidss",
+      "value": "5538156861759068379",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "ymex",
+      "value": "2074428380.yrts.1759068380",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "gdpr",
+      "value": "0",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "_ym_uid",
+      "value": "1759068381785902470",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "L",
+      "value": "RU0IeGxkYFRpfVQIT1NYWmpuflAEeloLFlM4JncJGyYsFAAjWSQ3.1759068556.1232349.39832.5fc27b9f3a4b4ab14f874d6c51f92163",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "_ym_d",
+      "value": "1759069921",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "yabs-vdrf",
+      "value": "A0",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "yandex_login",
+      "value": "zarik.merser",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "isa",
+      "value": "lGUvUDUHxoKt2sx5ZPAButkIIwPTsfsz6puZURf2/CppUvGsuSGZnWvZrIqG2gREI68x9xkROrJ95R4A2b/d+npcrl4=",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "sae",
+      "value": "0:64342867-34EC-4993-9098-E90CE9262D62:p:25.8.4.761:w:d:RU:20250928",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "_ym_isad",
+      "value": "2",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "ya-wordstat-tour",
+      "value": "true",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "ya-wordstat-webmaster-banner-viewed",
+      "value": "true",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "instruction",
+      "value": "1",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "ys",
+      "value": "def_bro.1#udn.czo5MDQwNjA5MTpnZzrQkNC70LXQutGBINCc0LXRgNGB0LXRgA%3D%3D#wprid.1759784133827209-17123726457838585064-balancer-l7leveler-kubr-yp-vla-83-BAL#c_chck.659153008",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "yp",
+      "value": "1759852363.uc.ru#1759852363.duc.ru#1790604381.brd.6301000000#1790604381.cld.2270452#2074428505.multib.1#2075144135.pcs.0#1759932625.dlp.1#1791320135.swntab.0#1761747025.hdrc.1#2074429856.skin.s#1790704978.dc_neuro.10#1760379902.szm.1_75:2195x1235:865x1064:15",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "_ym_visorc",
+      "value": "w",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "_yasc",
+      "value": "hfx4MeOEGfH+sCuKwLfZdspVsokVLN7+CXbiurdKibKmqezivATjPl0ESRL/nXD+khQsVQF8BBhQtO/Tiw==",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    },
+    {
+      "name": "bh",
+      "value": "Ek8iTm90KUE7QnJhbmQiO3Y9IjgiLCAiQ2hyb21pdW0iO3Y9IjEzOCIsICJZYUJyb3dzZXIiO3Y9IjI1LjgiLCAiWW93c2VyIjt2PSIyLjUiGgUieDg2IiIMIjI1LjguNC43NjEiKgI/MDICIiI6CSJXaW5kb3dzIkIIIjEwLjAuMCJKBCI2NCJSZiJOb3QpQTtCcmFuZCI7dj0iOC4wLjAuMCIsICJDaHJvbWl1bSI7dj0iMTM4LjAuNzIwNC43NjEiLCAiWWFCcm93c2VyIjt2PSIyNS44LjQuNzYxIiwgIllvd3NlciI7dj0iMi41IloCPzBgy+aQxwZqIdzK4f8IktihsQOfz+HqA/v68OcN6//99g+K1Im+BPOBAg==",
+      "domain": ".wordstat.yandex.ru",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true
+    }
+  ]
+}

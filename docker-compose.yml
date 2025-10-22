@@ -1,0 +1,55 @@
+version: '3.8'
+
+services:
+  yandex-bot:
+    build: .
+    container_name: yandex-wordstat-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      # Монтируем директорию для базы данных
+      - ./data:/app/data
+      # Монтируем директорию для логов
+      - ./logs:/app/logs
+    environment:
+      - PYTHONPATH=/app
+      - PYTHONUNBUFFERED=1
+    # Настройки ресурсов
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+        reservations:
+          memory: 256M
+    # Health check
+    healthcheck:
+      test: ["CMD", "python", "-c", "import requests; requests.get('https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getMe')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    # Логирование
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Опциональный сервис для мониторинга логов
+  log-watcher:
+    image: busybox
+    container_name: log-watcher
+    restart: "no"
+    volumes:
+      - ./logs:/logs
+    command: tail -f /logs/yandex_wordstat_bot.log
+    depends_on:
+      - yandex-bot
+    profiles:
+      - monitoring
+
+# Сеть для сервисов
+networks:
+  default:
+    name: yandex-bot-network
